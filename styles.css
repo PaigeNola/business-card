@@ -1,0 +1,80 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: monaco, sans-serif;
+    
+}
+
+.whole_damn_thing {
+    margin: auto;
+    width: 500px
+}
+
+
+.card {
+    width: 502px;
+    margin-bottom: 0px;
+    padding: 0px;
+    display: flex;
+    text-align: center;
+    background: #CE1257;
+    border-radius: 50px 40px 0 0;
+    /* border-bottom: 25px solid #218380; */
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+    lilac = #d8cefe
+     */
+}
+.avatar {
+    width: 356px;
+    border-radius: 50px 0 0 0;
+    /* width: 250px; */
+    /* border-right: 6px solid #218380; */
+}
+.info {
+    margin: auto;
+    padding-left: 16px;
+    padding-right: 10px;
+    color: transparent;
+    text-shadow: .5px .75px .5px #DAD2D8, 0 0 0 #5E0827;
+}
+.footer {
+    display: flex;
+    width: 500px;
+    background: #218380;
+    text-justify: center;
+    color: #DAD2D8;
+    margin: 0;
+    padding: 4px 1px 8px 1px;
+    justify-content: space-evenly;
+    border-radius: 0 0 50px 50px; 
+}
+.gallup {
+    margin: 0;
+}  
+
+
+/* #655361
+.border-blue {
+    border: 1px dotted blue;
+} */
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
